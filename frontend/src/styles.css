@@ -106,3 +106,5 @@ body { font-family: Inter, system-ui, "Segoe UI", sans-serif; color: var(--text)
   .shell { grid-template-columns: 1fr; grid-template-rows: auto 60vh auto; height: auto; }
   .panel { border-right: none; border-bottom: 1px solid var(--line); }
 }
+
+.leaflet-tile { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9); }

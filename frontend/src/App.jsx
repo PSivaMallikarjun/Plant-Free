@@ -181,8 +181,8 @@ export default function App() {
         <div className="mapwrap">
           <MapContainer center={[20, 78]} zoom={4} className="map">
             <TileLayer
-              url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-              attribution="&copy; OpenStreetMap &copy; CARTO"
+              url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+              attribution="&copy; OpenStreetMap contributors"
             />
             <ClickToPick onPick={onMapClick} />
             {plantings.map((p) => (
