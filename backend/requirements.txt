@@ -1,0 +1,5 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+# Optional, for real satellite greenness (NDVI) from Google Earth Engine:
+# earthengine-api>=0.1.390
